@@ -1,7 +1,7 @@
 import Button from "./Button";
 
 function Nav(){
-    let token = "idufdifuhduf";
+    let token = "";
     return(
         <>
             <nav className="flex items-center justify-around p-5 dm-sans">

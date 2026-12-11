@@ -3,11 +3,19 @@ import Nav from "./Nav";
 import Hero from "./Hero";
 import { ShopByOccasion } from "./ShopByOccasion";
 import {Wrapper} from "./SectionWrapper";
+import { useState } from "react";
+import Form from "./Form";
 
 function Index(){
-    let num1 = 100
+
+    console.log('Landing Page Rendered!')
+
+    // let num1 = 100 //normal variable
+    const [num1, change] = useState(100); //as a state
+
+    
     function add(){
-        num1 ++;
+        change(num1 + 1);
         console.log(num1);
     }
 
@@ -42,7 +50,9 @@ function Index(){
             <p className="text-8xl block">{num1 < 18 && "🔞"}</p>
         </Wrapper>
 
-        <Wrapper title="Rubbish">dgidugduygdou</Wrapper>
+        <Wrapper title="Form" className="flex justify-center">
+            <Form/>
+        </Wrapper>
         </>
     )
 }
