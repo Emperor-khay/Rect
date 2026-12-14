@@ -1,3 +1,4 @@
+import { Link } from "react-router";
 import Button from "./Button";
 
 function Nav(){
@@ -12,11 +13,25 @@ function Nav(){
 
                 {/* <!-- nav links --> */}
                 <div className="flex gap-4 items-center">
-                    <a href="" className="text-xl pb-1 pt-0.5 px-3 hover:bg-Deep-Espresso hover:text-Warm-Ivory hover:rounded-xl">Home</a>
-                    <a href="" className="text-xl pb-1 pt-0.5 px-3 hover:bg-Deep-Espresso hover:text-Warm-Ivory hover:rounded-xl">Shop Flowers</a>
-                    <a href="" className="text-xl pb-1 pt-0.5 px-3 hover:bg-Deep-Espresso hover:text-Warm-Ivory hover:rounded-xl">Collections</a>
-                    <a href="" className="text-xl pb-1 pt-0.5 px-3 hover:bg-Deep-Espresso hover:text-Warm-Ivory hover:rounded-xl">Our Story</a>
-                    <a href="" className="text-xl pb-1 pt-0.5 px-3 hover:bg-Deep-Espresso hover:text-Warm-Ivory hover:rounded-xl">Contact</a>
+                    <Link to={"/"}>
+                        <button className="text-xl pb-1 pt-0.5 px-3 hover:bg-Deep-Espresso hover:text-Warm-Ivory hover:rounded-xl">Home</button>
+                    </Link>
+
+                    <Link to={"/shop"}>
+                        <button className="text-xl pb-1 pt-0.5 px-3 hover:bg-Deep-Espresso hover:text-Warm-Ivory hover:rounded-xl">Shop Flowers</button>
+                    </Link>
+
+                    <Link>
+                        <button className="text-xl pb-1 pt-0.5 px-3 hover:bg-Deep-Espresso hover:text-Warm-Ivory hover:rounded-xl">Collections</button>
+                    </Link>
+
+                    <Link to={"/story"}>
+                        <button className="text-xl pb-1 pt-0.5 px-3 hover:bg-Deep-Espresso hover:text-Warm-Ivory hover:rounded-xl">Our Story</button>
+                    </Link>
+
+                    <Link>
+                        <button className="text-xl pb-1 pt-0.5 px-3 hover:bg-Deep-Espresso hover:text-Warm-Ivory hover:rounded-xl">Contact</button>
+                    </Link>
                 </div>
 
                 {/* <!-- Action Button --> */}

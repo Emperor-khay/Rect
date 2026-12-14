@@ -5,6 +5,7 @@ import { ShopByOccasion } from "./ShopByOccasion";
 import {Wrapper} from "./SectionWrapper";
 import { useState } from "react";
 import Form from "./Form";
+import { Story } from "./OurStory";
 
 function Index(){
 
@@ -15,7 +16,9 @@ function Index(){
 
     
     function add(){
-        change(num1 + 1);
+        // change(num1 + 1);
+        change((c)=>{return c + 1});
+        // num1 ++
         console.log(num1);
     }
 
@@ -53,6 +56,10 @@ function Index(){
         <Wrapper title="Form" className="flex justify-center">
             <Form/>
         </Wrapper>
+
+        {/* <Wrapper title="Our Story">
+            <Story/>
+        </Wrapper> */}
         </>
     )
 }

@@ -103,7 +103,7 @@ const Form = () => {
                         <label htmlFor="terms" className="text-2xl">
                             I agree to terms and conditions
                         </label>
-                        <input type="checkbox" name="terms"  class="w-5 h-5 text-black bg-neutral-secondary-medium border-default-medium rounded-xs ring-offset-neutral-primary focus:ring-2 focus:ring-black" />
+                        <input type="checkbox" name="terms"  className="w-5 h-5 text-black bg-neutral-secondary-medium border-default-medium rounded-xs ring-offset-neutral-primary focus:ring-2 focus:ring-black" />
                         <p className="text-red-500 text-xl" id="terms_error"></p>
                     </div>
         
